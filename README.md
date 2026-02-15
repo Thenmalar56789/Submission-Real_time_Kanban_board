@@ -31,34 +31,29 @@ It allows users to:
 **Project Structure**
 backend/   → Node.js + Express + Socket.IO server
 frontend/  → React application
-Copy code
 
 **Local Setup Instructions**
 
 **1. Clone the repository**
 git clone  cd 
-Copy code
 
 **2. Install dependencies**
 
 **Backend**
 cd backend npm install npm start
-Copy code
 
 **Frontend**
 cd frontend npm install npm run dev
-Copy code
 
 **3. Open in browser**
-http://localhost:5173�
-Copy code
+http://localhost:5173
 
 **Deployment**
 
 This project is deployed for demonstration purposes.
 
 **Live Demo:**  
-(Add your deployed link here if available)
+https://drive.google.com/file/d/1rJrhB0eNUoX-meKMYd2EXBu6XYGaJPzC/view?usp=drivesdk
 
 **Author**
 
