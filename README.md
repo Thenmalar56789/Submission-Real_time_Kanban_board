@@ -32,26 +32,6 @@ It allows users to:
 backend/   → Node.js + Express + Socket.IO server
 frontend/  → React application
 
-**Local Setup Instructions**
-
-**1. Clone the repository**
-git clone  cd 
-
-**2. Install dependencies**
-
-**Backend**
-cd backend npm install npm start
-
-**Frontend**
-cd frontend npm install npm run dev
-
-**3. Open in browser**
-http://localhost:5173
-
-**Deployment**
-
-This project is deployed for demonstration purposes.
-
 **Live Demo:**  
 https://drive.google.com/file/d/1rJrhB0eNUoX-meKMYd2EXBu6XYGaJPzC/view?usp=drivesdk
 
